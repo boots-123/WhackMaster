@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Whack Master 打地鼠樂園</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Whack Master</div>
+    <div class="nav-links">
+      <a href="#features">遊戲特色</a>
+      <a href="#game">開始遊戲</a>
+      <a href="#about">專案資訊</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-text">
+      <div class="tag">Interactive Game Website</div>
+      <h1>Whack<br>Master</h1>
+      <h2>經典打地鼠互動遊戲</h2>
+      <p>
+        挑戰你的反應速度，打中普通地鼠得分，
+        抓住稀有黃金地鼠獲得高分，突破自己的最高紀錄。
+      </p>
+      <div class="hero-buttons">
+        <a href="#game" class="btn primary">開始挑戰</a>
+        <a href="#features" class="btn secondary">遊戲介紹</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="big-mole">🐹</div>
+      <div class="hero-card-text">Ready to whack?</div>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <div class="section-tag">Game Rules</div>
+    <h2 class="section-title">遊戲特色</h2>
+    <p class="section-subtitle">不同地鼠有不同分數，考驗你的眼力與反應。</p>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="icon">🐹</div>
+        <h3>普通地鼠</h3>
+        <p>點擊普通地鼠可獲得 1 分，是最基本的得分方式。</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">💰</div>
+        <h3>黃金地鼠</h3>
+        <p>稀有出現，成功點擊可獲得 10 分，是衝高分的關鍵。</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">⏱️</div>
+        <h3>30 秒挑戰</h3>
+        <p>遊戲限時 30 秒，必須在短時間內盡可能累積分數。</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">🏆</div>
+        <h3>最高分紀錄</h3>
+        <p>系統會自動儲存最高分，重新整理後也能保留紀錄。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="game" class="section game-section">
+    <div class="game-header">
+      <div>
+        <div class="section-tag">Play Now</div>
+        <h2 class="section-title">開始遊戲</h2>
+        <p class="section-subtitle">按下開始後，地鼠會隨機出現在洞口中。</p>
+      </div>
+
+      <div class="score-card">
+        <p>最高分</p>
+        <h3 id="highScore">0</h3>
+        <span>Best Score</span>
+      </div>
+    </div>
+
+    <div class="game-panel">
+      <div class="game-top">
+        <button id="startBtn" class="btn primary">開始遊戲</button>
+        <div class="game-stats">
+          <p>分數：<span id="score">0</span></p>
+          <p>時間：<span id="time">30</span> 秒</p>
+        </div>
+      </div>
+
+      <div class="board">
+        <div class="hole"></div>
+        <div class="hole"></div>
+        <div class="hole"></div>
+        <div class="hole"></div>
+        <div class="hole"></div>
+        <div class="hole"></div>
+        <div class="hole"></div>
+        <div class="hole"></div>
+        <div class="hole"></div>
+      </div>
+
+      <h3 id="message">點擊開始，準備打地鼠！</h3>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="section-tag">Project Info</div>
+    <h2 class="section-title">專案資訊</h2>
+
+    <div class="about-card">
+      <p>雲端期末互動式網站專案</p>
+      <p>開發者：蔡宗諺</p>
+      <p>技術：HTML、CSS、JavaScript、GitHub、Railway</p>
+    </div>
+  </section>
+
+  <div id="endModal" class="modal hidden">
+    <div class="modal-content">
+      <h2>遊戲結束！</h2>
+      <p>你的分數：<span id="finalScore">0</span></p>
+      <p>最高分：<span id="finalHighScore">0</span></p>
+      <button id="restartBtn" class="btn primary">再玩一次</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
